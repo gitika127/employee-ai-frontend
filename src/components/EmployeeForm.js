@@ -37,7 +37,7 @@ function EmployeeForm() {
             };
 
             const response = await axios.post(
-                "http://localhost:5000/api/employees",
+                "https://employee-ai-backend-ptnq.onrender.com/api/employees",
                 employeeData
             );
 

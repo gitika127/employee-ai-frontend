@@ -17,10 +17,10 @@ function EmployeeList() {
 
         try {
 
-            let url = "http://localhost:5000/api/employees";
+            let url = "https://employee-ai-backend-ptnq.onrender.com/api/employees";
 
             if (department) {
-                url = `http://localhost:5000/api/employees/search?department=${department}`;
+                url = `https://employee-ai-backend-ptnq.onrender.com/api/employees/search?department=${department}`;
             }
 
             const response = await axios.get(url);
@@ -41,7 +41,7 @@ function EmployeeList() {
             setLoading(true);
 
             const response = await axios.post(
-                "http://localhost:5000/api/ai/recommend",
+                "https://employee-ai-backend-ptnq.onrender.com/api/ai/recommend",
                 employee
             );
 
